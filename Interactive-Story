@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Robert's Interactive Story</title>
+    <style>
+        /* basic page styling */
+        body {
+        font-family: 'georgia', serif;
+        background-color: #12161f;
+        color: #e2e8f0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 20px;
+        }
+
+        /* story container */
+        .story-book {
+            max-width: 600px;
+            width: 100%;
+            background-color: #1e2533;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid #2e384d;
+    
+        }
+
+        /* hide all scenes by default */
+        .scene {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* show the starting scene when the page first loads (no # in URL) */
+        .scene: :first-of-type {
+            display: block;
+        }
+
+        /* when ANY scene is targeted via a link, hide the default first scene... */
+        .story-book: has(.scene:target) .scene:first-of-type {
+            display: none;
+        }
+
+        /* typography & choice buttons */
+        h1 {
+            color: #f8fafc;
+            margin-top: 0;
+            font-size: 1.8rem;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 0.75rem;
+        }
+
+        p {
+            line-height: 1.7;
+            font-size: 1.1rem;
+            color: #cbd5e1;
+            margin-bottom: 2rem;            
+        }
+
+        .choices-btn {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .choice-btn {
+            display: block;
+            padding: 14px 18px;
+            background-color: #2b3548;
+            color: #38bdf8;
+            text-decoration: none;
+            border-radius: 8px;
+            border: 1px solid #3b4861;
+            font-family: system-ui, sans-serif;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+
+       .choice-btn: hover {
+        background-color: #38bdf8;
+        color: #0f172a;
+        transform: translateX(4px);
+       }
+
+       @keyframes fadeIn {
+        from   opacity: 0; transform: translateY(8px); to }
+       }
