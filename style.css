@@ -49,6 +49,7 @@ nav li  {
     text-decoration: none;
     font-size: 17px;
     letter-spacing: 0.2rem;
+    text-shadow: black 1px 1px;
 }
 
 a:link  {
@@ -60,9 +61,12 @@ a:hover {
     color: orange;
 }
 
+a:focus {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
 a:visited {
-    color: red;
-    /* Doesn't seem to be working */
+    color: navy;
 }
 
 .hero {
@@ -160,7 +164,7 @@ ol {
     z-index: 99;
     border: none;
     outline: none;
-    background: (rgba(250, 114, 2, 0.272));
+    background: white;
 }
 
 #myBtn:hover {
